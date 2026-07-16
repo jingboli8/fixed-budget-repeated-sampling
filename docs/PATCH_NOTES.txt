@@ -1,0 +1,15 @@
+Compatibility patches applied for running CrossCodeEval with the current environment:
+
+1. custom_generate.py:
+   - changed deepspeed import path from transformers.deepspeed to transformers.integrations.deepspeed
+   - removed unused ForceTokensLogitsProcessor import
+   - guarded _validate_model_class() with hasattr(...) due to newer Transformers model classes
+
+2. Motivation:
+   - these are minimal runtime compatibility fixes for newer Transformers versions
+   - benchmark task files, model weights, and evaluation target definitions were not changed
+
+3. Status:
+   - benchmark data unchanged
+   - model unchanged
+   - generation helper compatibility under active debugging

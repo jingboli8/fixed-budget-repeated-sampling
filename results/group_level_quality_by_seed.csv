@@ -1,0 +1,61 @@
+language,seed,series,mean_cosine
+csharp,42,32B single generation,0.445215
+csharp,42,7B best-cosine upper bound,0.51228
+csharp,42,7B logP-selected,0.457146
+csharp,123,32B single generation,0.4511
+csharp,123,7B best-cosine upper bound,0.498392
+csharp,123,7B logP-selected,0.452318
+csharp,999,32B single generation,0.49833
+csharp,999,7B best-cosine upper bound,0.577298
+csharp,999,7B logP-selected,0.516774
+csharp,1001,32B single generation,0.496175
+csharp,1001,7B best-cosine upper bound,0.558827
+csharp,1001,7B logP-selected,0.517553
+csharp,1002,32B single generation,0.506245
+csharp,1002,7B best-cosine upper bound,0.583857
+csharp,1002,7B logP-selected,0.521098
+csharp,1003,32B single generation,0.482362
+csharp,1003,7B best-cosine upper bound,0.526794
+csharp,1003,7B logP-selected,0.482239
+csharp,1004,32B single generation,0.496348
+csharp,1004,7B best-cosine upper bound,0.574738
+csharp,1004,7B logP-selected,0.51669
+csharp,1005,32B single generation,0.512114
+csharp,1005,7B best-cosine upper bound,0.538493
+csharp,1005,7B logP-selected,0.497201
+csharp,1006,32B single generation,0.505337
+csharp,1006,7B best-cosine upper bound,0.535127
+csharp,1006,7B logP-selected,0.481025
+csharp,1007,32B single generation,0.480767
+csharp,1007,7B best-cosine upper bound,0.565688
+csharp,1007,7B logP-selected,0.508993
+python,42,32B single generation,0.284121
+python,42,7B best-cosine upper bound,0.394527
+python,42,7B logP-selected,0.343263
+python,123,32B single generation,0.299964
+python,123,7B best-cosine upper bound,0.417678
+python,123,7B logP-selected,0.361953
+python,999,32B single generation,0.311815
+python,999,7B best-cosine upper bound,0.400018
+python,999,7B logP-selected,0.341114
+python,1001,32B single generation,0.32663
+python,1001,7B best-cosine upper bound,0.403969
+python,1001,7B logP-selected,0.356381
+python,1002,32B single generation,0.336217
+python,1002,7B best-cosine upper bound,0.410568
+python,1002,7B logP-selected,0.369828
+python,1003,32B single generation,0.31592
+python,1003,7B best-cosine upper bound,0.437607
+python,1003,7B logP-selected,0.386478
+python,1004,32B single generation,0.283746
+python,1004,7B best-cosine upper bound,0.39394
+python,1004,7B logP-selected,0.320219
+python,1005,32B single generation,0.343294
+python,1005,7B best-cosine upper bound,0.43997
+python,1005,7B logP-selected,0.386188
+python,1006,32B single generation,0.328071
+python,1006,7B best-cosine upper bound,0.432323
+python,1006,7B logP-selected,0.375704
+python,1007,32B single generation,0.306078
+python,1007,7B best-cosine upper bound,0.395317
+python,1007,7B logP-selected,0.337936

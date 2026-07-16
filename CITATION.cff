@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the bachelor thesis."
+title: "Fixed-Budget Repeated Sampling for Cross-File Code Completion"
+type: software
+authors:
+  - family-names: Li
+    given-names: Jingbo
+repository-code: "https://github.com/jingboli8/fixed-budget-repeated-sampling"
+license: MIT
+date-released: 2026-07-16
+institution:
+  name: Leiden University

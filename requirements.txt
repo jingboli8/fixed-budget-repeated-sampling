@@ -1,0 +1,24 @@
+# Core analysis and visualization
+numpy
+pandas
+scipy
+matplotlib
+
+# Model generation and dataset loading
+torch
+transformers
+accelerate
+datasets
+tqdm
+
+# Evaluation utilities retained from the CrossCodeEval pipeline
+nltk
+sacrebleu
+fuzzywuzzy
+timeout-decorator
+tree-sitter
+
+# Optional inference backends included in scripts/generation
+openai
+tiktoken
+vllm
