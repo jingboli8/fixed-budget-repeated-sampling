@@ -96,6 +96,16 @@ The `scripts/generation/` directory contains scripts for single and repeated gen
 
 The `scripts/evaluation/` directory contains scripts for candidate-level cosine similarity, selected-prediction cosine similarity, evaluation utilities, programming-language keyword handling, and candidate summary generation.
 
+The main evaluation scripts are:
+
+- `scripts/evaluation/compute_prediction_cosine.py` computes character n-gram cosine similarity between single-generation predictions and ground-truth completions.
+- `scripts/evaluation/compute_candidate_cosine.py` computes cosine similarity for every repeated-sampling candidate and identifies the best-cosine candidate for each task.
+- `scripts/evaluation/summarize_candidate_cosine.py` compares the logP-selected candidate with the best-cosine candidate and produces task-level summaries.
+
+The final results across the ten seed groups are aggregated by:
+
+- `scripts/analysis/summarize_10group_results.py`, which produces the group-level statistical summary, including mean differences, confidence intervals, paired tests, and wins, losses, and ties.
+
 ### Analysis
 
 The `scripts/analysis/` directory contains scripts for creating random sampled groups, aggregating ten-group results, paired Python comparisons, validation against raw experiment outputs, and final summary generation.
